@@ -1,0 +1,127 @@
+{
+ "id": "bourdons",
+ "meta": {
+  "titre": "Les bourdons",
+  "desc": "Clé de démonstration sur la couleur de l’abdomen.",
+  "version": "0.1"
+ },
+ "start": "b1",
+ "nodes": {
+  "b1": {
+   "q": "Quelle est la couleur de l’extrémité de l’abdomen ?",
+   "layout": "grille",
+   "choices": [
+    {
+     "t": "Blanche",
+     "go": "b2",
+     "imgs": [
+      {
+       "src": "images/demo/b-terr.svg",
+       "alt": "b-terr"
+      }
+     ]
+    },
+    {
+     "t": "Orange ou rouge",
+     "go": "r_lapid",
+     "imgs": [
+      {
+       "src": "images/demo/b-lapid.svg",
+       "alt": "b-lapid"
+      }
+     ]
+    },
+    {
+     "t": "Brun-roux sur tout le corps",
+     "go": "r_pasc",
+     "imgs": [
+      {
+       "src": "images/demo/b-pasc.svg",
+       "alt": "b-pasc"
+      }
+     ]
+    }
+   ]
+  },
+  "b2": {
+   "q": "Combien de bandes jaunes ?",
+   "layout": "liste",
+   "choices": [
+    {
+     "t": "Deux bandes jaune foncé (thorax et abdomen)",
+     "go": "r_terr",
+     "imgs": [
+      {
+       "src": "images/demo/b-terr.svg",
+       "alt": "b-terr"
+      }
+     ]
+    },
+    {
+     "t": "Collier jaune citron, bande abdominale étroite",
+     "go": "r_luc",
+     "imgs": [
+      {
+       "src": "images/demo/b-luc.svg",
+       "alt": "b-luc"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "results": {
+  "r_terr": {
+   "nom": "Bourdon terrestre (démo)",
+   "latin": "Bombus terrestris-type",
+   "type": "Social",
+   "periode": "Février à octobre",
+   "desc": "Deux bandes jaune foncé et pointe blanche.",
+   "imgs": [
+    {
+     "src": "images/demo/b-terr.svg",
+     "alt": "b-terr"
+    }
+   ]
+  },
+  "r_luc": {
+   "nom": "Bourdon à bande étroite (démo)",
+   "latin": "Bombus lucorum-type",
+   "type": "Social",
+   "periode": "Mars à septembre",
+   "desc": "Collier citron net, pointe blanche.",
+   "imgs": [
+    {
+     "src": "images/demo/b-luc.svg",
+     "alt": "b-luc"
+    }
+   ]
+  },
+  "r_lapid": {
+   "nom": "Bourdon à cul rouge (démo)",
+   "latin": "Bombus lapidarius-type",
+   "type": "Social",
+   "periode": "Avril à septembre",
+   "desc": "Noir avec l’extrémité de l’abdomen orange vif.",
+   "imgs": [
+    {
+     "src": "images/demo/b-lapid.svg",
+     "alt": "b-lapid"
+    }
+   ]
+  },
+  "r_pasc": {
+   "nom": "Bourdon des mousses (démo)",
+   "latin": "Bombus pascuorum-type",
+   "type": "Social",
+   "periode": "Mars à octobre",
+   "desc": "Entièrement brun-roux, peu contrasté.",
+   "imgs": [
+    {
+     "src": "images/demo/b-pasc.svg",
+     "alt": "b-pasc"
+    }
+   ]
+  }
+ }
+}
