@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150"><rect width="200" height="150" fill="#cfe3c4"/>
-<g transform="translate(100 75) scale(0.85) translate(-100 -60)">
-<ellipse cx="60" cy="38" rx="28" ry="16" fill="#9ec9e0" opacity=".6" transform="rotate(-20 60 38)"/>
-<ellipse cx="95" cy="34" rx="30" ry="14" fill="#9ec9e0" opacity=".6" transform="rotate(10 95 34)"/>
-<ellipse cx="110" cy="62" rx="48" ry="25" fill="#b8341e"/>
-<clipPath id="c"><ellipse cx="110" cy="62" rx="48" ry="25"/></clipPath><g clip-path="url(#c)"><rect x="88" y="40" width="9" height="40" fill="#f2c230" opacity=".9"/><rect x="102" y="40" width="9" height="40" fill="#f2c230" opacity=".9"/></g>
-<circle cx="52" cy="62" r="17" fill="#b8341e"/><circle cx="46" cy="58" r="3" fill="#fff"/><circle cx="46" cy="58" r="1.4" fill="#111"/>
-<path d="M40 48 Q30 34 22 34 M48 46 Q44 30 36 28" stroke="#b8341e" stroke-width="2" fill="none"/>
-<path d="M85 84 L80 100 M105 86 L103 103 M125 84 L130 100" stroke="#b8341e" stroke-width="3" stroke-linecap="round"/></g></svg>
