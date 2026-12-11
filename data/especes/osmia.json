@@ -1,0 +1,18 @@
+{
+ "id": "osmia",
+ "nom": "Osmie",
+ "latin": "Osmia sp.",
+ "type": "Solitaire",
+ "periode": "Avril à juillet",
+ "desc": "Abeille maçonne, niche dans les tiges creuses et trous de murs.",
+ "imgs": [
+  {
+   "src": "images/demo/osmia.svg",
+   "alt": "osmia"
+  }
+ ],
+ "famille": "Megachilidae",
+ "similaires": [
+  "megachile"
+ ]
+}

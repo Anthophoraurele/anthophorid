@@ -1,0 +1,28 @@
+{
+ "id": "bombus",
+ "nom": "Bourdon",
+ "latin": "Bombus sp.",
+ "type": "Social",
+ "periode": "Mars à octobre",
+ "desc": "Grosse abeille ronde et très velue. Voir la clé « Les bourdons » pour aller plus loin.",
+ "confusions": "Certaines mouches syrphes (Volucella).",
+ "imgLayout": "mosaique",
+ "imgs": [
+  {
+   "src": "images/demo/bombus.svg",
+   "alt": "Profil",
+   "legende": "Profil"
+  },
+  {
+   "src": "images/demo/bombus-b.svg",
+   "alt": "Variante",
+   "legende": "Variante"
+  },
+  {
+   "src": "images/demo/bombus-c.svg",
+   "alt": "Variante",
+   "legende": "Variante"
+  }
+ ],
+ "famille": "Apidae"
+}

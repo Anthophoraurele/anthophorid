@@ -1,0 +1,15 @@
+{
+ "id": "lapid",
+ "nom": "Bourdon à cul rouge (démo)",
+ "latin": "Bombus lapidarius-type",
+ "type": "Social",
+ "periode": "Avril à septembre",
+ "desc": "Noir avec l’extrémité de l’abdomen orange vif.",
+ "imgs": [
+  {
+   "src": "images/demo/b-lapid.svg",
+   "alt": "b-lapid"
+  }
+ ],
+ "famille": "Apidae"
+}

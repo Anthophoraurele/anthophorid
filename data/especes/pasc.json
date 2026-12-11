@@ -1,0 +1,15 @@
+{
+ "id": "pasc",
+ "nom": "Bourdon des mousses (démo)",
+ "latin": "Bombus pascuorum-type",
+ "type": "Social",
+ "periode": "Mars à octobre",
+ "desc": "Entièrement brun-roux, peu contrasté.",
+ "imgs": [
+  {
+   "src": "images/demo/b-pasc.svg",
+   "alt": "b-pasc"
+  }
+ ],
+ "famille": "Apidae"
+}

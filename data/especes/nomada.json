@@ -1,0 +1,18 @@
+{
+ "id": "nomada",
+ "nom": "Nomade",
+ "latin": "Nomada sp.",
+ "type": "Parasite (abeille coucou)",
+ "periode": "Mars à juin",
+ "desc": "Pond dans les nids d’andrènes. Sans brosse à pollen, elle ressemble à une petite guêpe.",
+ "imgs": [
+  {
+   "src": "images/demo/nomada.svg",
+   "alt": "nomada"
+  }
+ ],
+ "famille": "Apidae",
+ "similaires": [
+  "andrena"
+ ]
+}

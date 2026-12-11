@@ -1,0 +1,18 @@
+{
+ "id": "megachile",
+ "nom": "Mégachile",
+ "latin": "Megachile sp.",
+ "type": "Solitaire",
+ "periode": "Juin à septembre",
+ "desc": "Abeille coupeuse de feuilles : disques réguliers découpés pour tapisser ses cellules.",
+ "imgs": [
+  {
+   "src": "images/demo/megachile.svg",
+   "alt": "megachile"
+  }
+ ],
+ "famille": "Megachilidae",
+ "similaires": [
+  "osmia"
+ ]
+}

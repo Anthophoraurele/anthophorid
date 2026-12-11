@@ -1,0 +1,23 @@
+{
+ "id": "andrena",
+ "nom": "Andrène",
+ "latin": "Andrena sp.",
+ "type": "Solitaire",
+ "periode": "Mars à juin",
+ "desc": "Abeille terricole, nids dans les sols nus ou sableux, souvent en colonies denses.",
+ "imgLayout": "bande",
+ "imgs": [
+  {
+   "src": "images/demo/andrena.svg",
+   "alt": "andrena"
+  },
+  {
+   "src": "images/demo/andrena-b.svg",
+   "alt": "andrena-b"
+  }
+ ],
+ "famille": "Andrenidae",
+ "similaires": [
+  "nomada"
+ ]
+}

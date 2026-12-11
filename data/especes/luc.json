@@ -1,0 +1,18 @@
+{
+ "id": "luc",
+ "nom": "Bourdon à bande étroite (démo)",
+ "latin": "Bombus lucorum-type",
+ "type": "Social",
+ "periode": "Mars à septembre",
+ "desc": "Collier citron net, pointe blanche.",
+ "imgs": [
+  {
+   "src": "images/demo/b-luc.svg",
+   "alt": "b-luc"
+  }
+ ],
+ "famille": "Apidae",
+ "similaires": [
+  "terr"
+ ]
+}

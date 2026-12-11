@@ -1,0 +1,18 @@
+{
+ "id": "terr",
+ "nom": "Bourdon terrestre (démo)",
+ "latin": "Bombus terrestris-type",
+ "type": "Social",
+ "periode": "Février à octobre",
+ "desc": "Deux bandes jaune foncé et pointe blanche.",
+ "imgs": [
+  {
+   "src": "images/demo/b-terr.svg",
+   "alt": "b-terr"
+  }
+ ],
+ "famille": "Apidae",
+ "similaires": [
+  "luc"
+ ]
+}

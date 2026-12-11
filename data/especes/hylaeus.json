@@ -1,0 +1,15 @@
+{
+ "id": "hylaeus",
+ "nom": "Abeille masquée",
+ "latin": "Hylaeus sp.",
+ "type": "Solitaire",
+ "periode": "Mai à septembre",
+ "desc": "Minuscule, presque sans poils ; elle avale le pollen et le régurgite au nid.",
+ "imgs": [
+  {
+   "src": "images/demo/hylaeus.svg",
+   "alt": "hylaeus"
+  }
+ ],
+ "famille": "Colletidae"
+}
