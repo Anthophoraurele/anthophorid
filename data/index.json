@@ -2,6 +2,7 @@
  "titre": "Qui est cette abeille ?",
  "cles": [
   "genres.json",
-  "bourdons.json"
+  "bourdons.json",
+  "Anthophores.json"
  ]
 }
