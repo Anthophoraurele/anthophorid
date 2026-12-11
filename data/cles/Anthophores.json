@@ -30,39 +30,29 @@
        "alt": "b-lapid"
       }
      ]
-    },
-    {
-     "t": "Brun-roux sur tout le corps",
-     "go": "r_pasc",
-     "imgs": [
-      {
-       "src": "images/demo/b-pasc.svg",
-       "alt": "b-pasc"
-      }
-     ]
     }
    ]
   },
   "b2": {
-   "q": "Combien de bandes jaunes ?",
+   "q": "Reste de la pilosité du premier article des tarses médians :",
    "layout": "liste",
    "choices": [
     {
-     "t": "Deux bandes jaune foncé (thorax et abdomen)",
-     "go": "r_terr",
+     "t": "Présence de longs poils clairement individualisés en plus du peigne de pilosité dense, parfois avec de longs poils sur les articles suivants des tarses médians",
+     "go": "b3",
      "imgs": [
       {
-       "src": "images/demo/b-terr.svg",
+       "src": "images/anthophores/b-terr.svg",
        "alt": "b-terr"
       }
      ]
     },
     {
-     "t": "Collier jaune citron, bande abdominale étroite",
-     "go": "r_luc",
+     "t": "Sans long poils individualisés, uniquement un peigne de pilosité dense sur le côté antérieur et parfois postérieur, jamais avec de long poils sur les articles suivants des tarses médians",
+     "go": "b8",
      "imgs": [
       {
-       "src": "images/demo/b-luc.svg",
+       "src": "images/anthophores/b-luc.svg",
        "alt": "b-luc"
       }
      ]
