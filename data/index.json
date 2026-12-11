@@ -4,5 +4,17 @@
   "genres.json",
   "bourdons.json",
   "Anthophores.json"
+ ],
+ "especes": [
+  "bombus.json",
+  "andrena.json",
+  "osmia.json",
+  "megachile.json",
+  "hylaeus.json",
+  "nomada.json",
+  "terr.json",
+  "luc.json",
+  "lapid.json",
+  "pasc.json"
  ]
 }

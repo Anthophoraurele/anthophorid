@@ -157,100 +157,22 @@
  },
  "results": {
   "r_bombus": {
-   "nom": "Bourdon",
-   "latin": "Bombus sp.",
-   "type": "Social",
-   "periode": "Mars à octobre",
-   "desc": "Grosse abeille ronde et très velue. Voir la clé « Les bourdons » pour aller plus loin.",
-   "confusions": "Certaines mouches syrphes (Volucella).",
-   "imgLayout": "mosaique",
-   "imgs": [
-    {
-     "src": "images/demo/bombus.svg",
-     "alt": "Profil",
-     "legende": "Profil"
-    },
-    {
-     "src": "images/demo/bombus-b.svg",
-     "alt": "Variante",
-     "legende": "Variante"
-    },
-    {
-     "src": "images/demo/bombus-c.svg",
-     "alt": "Variante",
-     "legende": "Variante"
-    }
-   ]
+   "fiche": "bombus"
   },
   "r_andrena": {
-   "nom": "Andrène",
-   "latin": "Andrena sp.",
-   "type": "Solitaire",
-   "periode": "Mars à juin",
-   "desc": "Abeille terricole, nids dans les sols nus ou sableux, souvent en colonies denses.",
-   "imgLayout": "bande",
-   "imgs": [
-    {
-     "src": "images/demo/andrena.svg",
-     "alt": "andrena"
-    },
-    {
-     "src": "images/demo/andrena-b.svg",
-     "alt": "andrena-b"
-    }
-   ]
+   "fiche": "andrena"
   },
   "r_osmia": {
-   "nom": "Osmie",
-   "latin": "Osmia sp.",
-   "type": "Solitaire",
-   "periode": "Avril à juillet",
-   "desc": "Abeille maçonne, niche dans les tiges creuses et trous de murs.",
-   "imgs": [
-    {
-     "src": "images/demo/osmia.svg",
-     "alt": "osmia"
-    }
-   ]
+   "fiche": "osmia"
   },
   "r_megachile": {
-   "nom": "Mégachile",
-   "latin": "Megachile sp.",
-   "type": "Solitaire",
-   "periode": "Juin à septembre",
-   "desc": "Abeille coupeuse de feuilles : disques réguliers découpés pour tapisser ses cellules.",
-   "imgs": [
-    {
-     "src": "images/demo/megachile.svg",
-     "alt": "megachile"
-    }
-   ]
+   "fiche": "megachile"
   },
   "r_hylaeus": {
-   "nom": "Abeille masquée",
-   "latin": "Hylaeus sp.",
-   "type": "Solitaire",
-   "periode": "Mai à septembre",
-   "desc": "Minuscule, presque sans poils ; elle avale le pollen et le régurgite au nid.",
-   "imgs": [
-    {
-     "src": "images/demo/hylaeus.svg",
-     "alt": "hylaeus"
-    }
-   ]
+   "fiche": "hylaeus"
   },
   "r_nomada": {
-   "nom": "Nomade",
-   "latin": "Nomada sp.",
-   "type": "Parasite (abeille coucou)",
-   "periode": "Mars à juin",
-   "desc": "Pond dans les nids d’andrènes. Sans brosse à pollen, elle ressemble à une petite guêpe.",
-   "imgs": [
-    {
-     "src": "images/demo/nomada.svg",
-     "alt": "nomada"
-    }
-   ]
+   "fiche": "nomada"
   }
  }
 }

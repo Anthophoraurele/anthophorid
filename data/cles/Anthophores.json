@@ -62,56 +62,16 @@
  },
  "results": {
   "r_terr": {
-   "nom": "Bourdon terrestre (démo)",
-   "latin": "Bombus terrestris-type",
-   "type": "Social",
-   "periode": "Février à octobre",
-   "desc": "Deux bandes jaune foncé et pointe blanche.",
-   "imgs": [
-    {
-     "src": "images/demo/b-terr.svg",
-     "alt": "b-terr"
-    }
-   ]
+   "fiche": "terr"
   },
   "r_luc": {
-   "nom": "Bourdon à bande étroite (démo)",
-   "latin": "Bombus lucorum-type",
-   "type": "Social",
-   "periode": "Mars à septembre",
-   "desc": "Collier citron net, pointe blanche.",
-   "imgs": [
-    {
-     "src": "images/demo/b-luc.svg",
-     "alt": "b-luc"
-    }
-   ]
+   "fiche": "luc"
   },
   "r_lapid": {
-   "nom": "Bourdon à cul rouge (démo)",
-   "latin": "Bombus lapidarius-type",
-   "type": "Social",
-   "periode": "Avril à septembre",
-   "desc": "Noir avec l’extrémité de l’abdomen orange vif.",
-   "imgs": [
-    {
-     "src": "images/demo/b-lapid.svg",
-     "alt": "b-lapid"
-    }
-   ]
+   "fiche": "lapid"
   },
   "r_pasc": {
-   "nom": "Bourdon des mousses (démo)",
-   "latin": "Bombus pascuorum-type",
-   "type": "Social",
-   "periode": "Mars à octobre",
-   "desc": "Entièrement brun-roux, peu contrasté.",
-   "imgs": [
-    {
-     "src": "images/demo/b-pasc.svg",
-     "alt": "b-pasc"
-    }
-   ]
+   "fiche": "pasc"
   }
  }
 }

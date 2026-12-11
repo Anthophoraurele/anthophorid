@@ -42,3 +42,13 @@ button{font:inherit}
 .keybtn small{display:block;color:var(--mut);font-family:system-ui,sans-serif}
 .tag{display:inline-block;background:var(--acc);color:#1b1810;border-radius:6px;padding:1px 8px;font:600 .75rem system-ui,sans-serif}
 .res h2{margin:.2em 0}.res i{color:var(--mut)}
+
+/* ---- fiches espèces & catalogue ---- */
+.search{width:100%;box-sizing:border-box;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin:12px 0}
+.spgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.spcard{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden}
+.spcard:hover{border-color:var(--acc)}
+.spcard img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--line)}
+.spcard div{padding:8px 10px}.spcard small{display:block;color:var(--mut);font-family:system-ui,sans-serif;font-style:italic}
+.links a{display:inline-block;margin:2px 6px 2px 0;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:2px 10px;font:.85rem system-ui,sans-serif;text-decoration:none}
+.links a:hover{border-color:var(--acc)}
