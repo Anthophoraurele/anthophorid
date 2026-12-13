@@ -1,22 +1,10 @@
 {
  "titre": "Qui est cette abeille ?",
  "cles": [
-  "genres.json",
-  "bourdons.json",
   "Anthophores_F.json",
   "Anthophores.json"
  ],
  "especes": [
-  "bombus.json",
-  "andrena.json",
-  "osmia.json",
-  "megachile.json",
-  "hylaeus.json",
-  "nomada.json",
-  "terr.json",
-  "luc.json",
-  "lapid.json",
-  "pasc.json",
   "anthophora_aestivalis.json",
   "anthophora_affinis.json",
   "anthophora_agama.json",
