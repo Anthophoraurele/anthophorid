@@ -3,6 +3,7 @@
  "cles": [
   "genres.json",
   "bourdons.json",
+  "Anthophores_F.json",
   "Anthophores.json"
  ],
  "especes": [
@@ -15,6 +16,38 @@
   "terr.json",
   "luc.json",
   "lapid.json",
-  "pasc.json"
+  "pasc.json",
+  "anthophora_aestivalis.json",
+  "anthophora_affinis.json",
+  "anthophora_agama.json",
+  "anthophora_atriceps.json",
+  "anthophora_atroalba.json",
+  "anthophora_balneorum.json",
+  "anthophora_bimaculata.json",
+  "anthophora_calcarata.json",
+  "anthophora_crassipes.json",
+  "anthophora_crinipes.json",
+  "anthophora_dispar.json",
+  "anthophora_dufourii.json",
+  "anthophora_femorata.json",
+  "anthophora_fulvipes.json",
+  "anthophora_fulvitarsis.json",
+  "anthophora_fulvodimidiata.json",
+  "anthophora_furcata.json",
+  "anthophora_gallica.json",
+  "anthophora_leucophaea.json",
+  "anthophora_mucida.json",
+  "anthophora_nigrovittata.json",
+  "anthophora_plumipes.json",
+  "anthophora_podagra.json",
+  "anthophora_pubescens.json",
+  "anthophora_punctilabris.json",
+  "anthophora_quadrimaculata.json",
+  "anthophora_retusa.json",
+  "anthophora_robusta.json",
+  "anthophora_senescens.json",
+  "anthophora_sichelii.json",
+  "anthophora_subterranea.json",
+  "anthophora_plagiata.json"
  ]
 }

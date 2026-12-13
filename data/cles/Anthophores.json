@@ -2,76 +2,1216 @@
  "id": "anthophores_M_terrain",
  "meta": {
   "titre": "Anthophores mâles - terrain",
-  "desc": "Clé de détermination des mâles Anthophores de France sur le terrain.",
-  "version": "0.1"
+  "desc": "Clé de terrain des mâles d’Anthophora de France (A. Baretje, 2026). * = espèces pas faciles à identifier.",
+  "version": "0.2"
  },
  "start": "b1",
  "nodes": {
   "b1": {
-   "q": "Présence d'une pilosité dense en forme de peigne sur le premier article des tarses médians ?",
-   "layout": "grille",
+   "layout": "large",
    "choices": [
     {
-     "t": "Présence (avec ou sans longue pilosité sur les autres articles des tarses médians)",
+     "t": "Bord antérieur du premier article des tarses médians avec une pilosité dense et longue en forme de peigne ou de brosse (Fig. 52-65); avec ou sans longs poils sur les autres articles des tarses",
      "go": "b2",
      "imgs": [
       {
-       "src": "images/anthophores/plumipes_M.jpg",
-       "alt": "plumipes_M"
+       "src": "images/anthophores/fig_M52.jpg",
+       "alt": "A. plumipes M (habitus)",
+       "legende": "Fig. 52 : A. plumipes ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M53.jpg",
+       "alt": "A. dispar M (habitus)",
+       "legende": "Fig. 53 : A. dispar ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M54.jpg",
+       "alt": "A. fulvitarsis M (habitus)",
+       "legende": "Fig. 54 : A. fulvitarsis ♂ (habitus)",
+       "credit": "Jordi (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M55.jpg",
+       "alt": "A. pubescens M (habitus)",
+       "legende": "Fig. 55 : A. pubescens ♂ (habitus)",
+       "credit": "Julia (CC BY-NC-SA, recadré)"
       }
-     ]
+     ],
+     "imgLayout": "grille"
     },
     {
-     "t": "Absence (souvent pilosité courte sur les autres articles des tarses médians)",
+     "t": "Bord antérieur du premier article des tarses médians sans pilosité dense, ou plus courte que la largeur du premier article des tarses médians (Fig. 66-87) ; pilosité plus courte sur les tarses",
      "go": "b14",
      "imgs": [
       {
-       "src": "images/anthophores/b-lapid.svg",
-       "alt": "b-lapid"
+       "src": "images/anthophores/fig_M66.jpg",
+       "alt": "A. fulvipes M (habitus)",
+       "legende": "Fig. 66 : A. fulvipes ♂ (habitus)",
+       "credit": "Stéphane Ferraris, (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M67.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+       "credit": "Robert (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M68.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 68 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M69.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 69 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
       }
-     ]
+     ],
+     "imgLayout": "grille"
     }
-   ]
+   ],
+   "q": "Point 1 : quel caractère observez-vous ?"
   },
   "b2": {
-   "q": "Reste de la pilosité du premier article des tarses médians :",
-   "layout": "liste",
+   "layout": "large",
    "choices": [
     {
-     "t": "Présence de longs poils clairement individualisés en plus du peigne de pilosité dense, parfois avec de longs poils sur les articles suivants des tarses médians",
+     "t": "Premier article des tarses médians avec des poils longs et clairement individualisés en plus de la brosse de poils dense (Fig. 52-57) ; parfois avec des longs poils sur les articles intermédiaires des tarses médians ; mandibules noires ou partiellement jaunes",
      "go": "b3",
      "imgs": [
       {
-       "src": "images/anthophores/b-terr.svg",
-       "alt": "b-terr"
+       "src": "images/anthophores/fig_M52.jpg",
+       "alt": "A. plumipes M (habitus)",
+       "legende": "Fig. 52 : A. plumipes ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M53.jpg",
+       "alt": "A. dispar M (habitus)",
+       "legende": "Fig. 53 : A. dispar ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M54.jpg",
+       "alt": "A. fulvitarsis M (habitus)",
+       "legende": "Fig. 54 : A. fulvitarsis ♂ (habitus)",
+       "credit": "Jordi (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M55.jpg",
+       "alt": "A. pubescens M (habitus)",
+       "legende": "Fig. 55 : A. pubescens ♂ (habitus)",
+       "credit": "Julia (CC BY-NC-SA, recadré)"
       }
-     ]
+     ],
+     "imgLayout": "grille"
     },
     {
-     "t": "Sans long poils individualisés, uniquement un peigne de pilosité dense sur le côté antérieur et parfois postérieur, jamais avec de long poils sur les articles suivants des tarses médians",
+     "t": "Premier article des tarses médians sans poils longs individualisés, seulement avec une dense brosse de poils sombres (Fig. 58-65) ; articles intermédiaires jamais avec de longs poils, au plus quelques soies isolées ; mandibules noires",
      "go": "b8",
      "imgs": [
       {
-       "src": "images/anthophores/b-luc.svg",
-       "alt": "b-luc"
+       "src": "images/anthophores/fig_M58.jpg",
+       "alt": "A. dufourii M (habitus)",
+       "legende": "Fig. 58 : A. dufourii ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M59.jpg",
+       "alt": "A. atriceps M (habitus)",
+       "legende": "Fig. 59 : A. atriceps ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M60.jpg",
+       "alt": "A. sichelii M (habitus)",
+       "legende": "Fig. 60 : A. sichelii ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M61.jpg",
+       "alt": "A. leucophaea M (habitus)",
+       "legende": "Fig. 61 : A. leucophaea ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
       }
-     ]
+     ],
+     "imgLayout": "grille"
     }
-   ]
+   ],
+   "q": "Point 2 : quel caractère observez-vous ?"
+  },
+  "b3": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Tous les articles des tarses médians avec une longue pilosité sombre sur le bord postérieur (Fig. 52-53) ; basitarse postérieur large et/ou bombé ; bandes apicales des tergites incomplètes ou peu nettes si présentes",
+     "go": "b4",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M52.jpg",
+       "alt": "A. plumipes M (habitus)",
+       "legende": "Fig. 52 : A. plumipes ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M53.jpg",
+       "alt": "A. dispar M (habitus)",
+       "legende": "Fig. 53 : A. dispar ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Au plus quelques poils longs sur les articles médians ; basitarse postérieur « normal » ou avec une petite dent (A. pubescens) (Fig. 54-XX) ; bandes apicales des tergites bien différenciés et visibles",
+     "go": "b5",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M54.jpg",
+       "alt": "A. fulvitarsis M (habitus)",
+       "legende": "Fig. 54 : A. fulvitarsis ♂ (habitus)",
+       "credit": "Jordi (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 3 : quel caractère observez-vous ?"
+  },
+  "b4": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Longue pilosité des tarses médians sombre, de plus en plus courte vers les articles distaux ; mandibules souvent avec une tache jaune (Fig. 52) ; basitarse postérieur large mais plat (Fig. 52) ; pilosité hirsute à coloration très variable, souvent avec des bandes de poils plus clairs mal définies sur les premiers tergites ; yeux souvent grisâtres",
+     "go": "r_plumipes",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M52.jpg",
+       "alt": "A. plumipes M (habitus)",
+       "legende": "Fig. 52 : A. plumipes ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Longue pilosité des tarses médians souvent mêlée de poils clairs sur le basitarse, pilosité plus longue sur le dernier article que les articles intermédiaires (Fig. 53) ; mandibules noires ; basitarse postérieur élargi et bombé ; marques faciales jaunes, foncées ; thorax et T1(2) à pilosité brune ou grisâtre ; T3-6 à pilosité noire, quelques poils clairs sur les côtés des T4-6 (Fig. 53) ; yeux verdâtres, foncés",
+     "go": "r_dispar",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M53.jpg",
+       "alt": "A. dispar M (habitus)",
+       "legende": "Fig. 53 : A. dispar ♂ (habitus)",
+       "credit": "Aurèle (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 4 : quel caractère observez-vous ?"
+  },
+  "b5": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Mandibules largement jaunes (Fig. 54) ; labre long et concave de profil ; tergites avec de larges bandes blanches bien marquées et une pilosité longue (Fig. 54) ; 15-17mm",
+     "go": "r_fulvitarsis",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M54.jpg",
+       "alt": "A. fulvitarsis M (habitus)",
+       "legende": "Fig. 54 : A. fulvitarsis ♂ (habitus)",
+       "credit": "Jordi (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Mandibules noires ou une petite tache claire ; labre « normal » ; <15mm",
+     "go": "b6"
+    }
+   ],
+   "q": "Point 5 : quel caractère observez-vous ?"
+  },
+  "b6": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Dessins faciaux blancs, souvent une petite tache blanche sur les mandibules (Fig. 55) ; pilosité des tarses médians peu developpée (Fig. 55) ; basitarse postérieur avec une petite dent au bord antérieur (Fig. 55) ; yeux noirs ; tergites à pilosité courte, feutrée ; 9-10mm",
+     "go": "r_pubescens",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M55.jpg",
+       "alt": "A. pubescens M (habitus)",
+       "legende": "Fig. 55 : A. pubescens ♂ (habitus)",
+       "credit": "Julia (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Dessins faciaux jaunâtres, mandibule avec ou sans petite tâche à la base ; basitarse postérieur normal ; yeux verts ; tergite à pilosité plus longue dressée ; (11-13mm) ; pilosité des tarses médians plus longue",
+     "go": "b7"
+    }
+   ],
+   "q": "Point 6 : quel caractère observez-vous ?"
+  },
+  "b7": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Mandibules parfois avec une tache jaune ; pilosité du basitarse médian plus longue et plus claire (Fig. 56) ; articles intermédiaires des tarses médians généralement sombres pas éclaircies (Fig. 56) ; sternites 4-5 à pilosité noire dense sur le disque *",
+     "go": "r_crinipes",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M56.jpg",
+       "alt": "A. crinipes M (habitus)",
+       "legende": "Fig. 56 : A. crinipes ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Mandibules noires ; pilosité du basitarse médian plus courte et plus sombre (Fig. 57) ; articles intermédiaires des tarses médians généralement éclaircies, orangés (Fig. 57) ; sternites 4-5 à pilosité identique aux autres sternites *",
+     "go": "r_senescens",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M57.jpg",
+       "alt": "A. senescens M (habitus)",
+       "legende": "Fig. 57 : A. senescens ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 7 : quel caractère observez-vous ?"
+  },
+  "b8": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Brosse de poils du premier article des tarses médians uniquement sur le côté antérieur, une brosse bien développée de chaque côté du dernier article (Fig. 58) ; face blanche et mandibules noires (Fig. 58) ; tibia et basitarse postérieurs modifiés ; yeux noirs ; 14-16mm",
+     "go": "r_dufourii",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M58.jpg",
+       "alt": "A. dufourii M (habitus)",
+       "legende": "Fig. 58 : A. dufourii ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Brosse de poils sur les côtés antérieur et postérieur du premier article des tarses médians (Fig. 59-65) ; face jaunâtre ou noire, mandibules toujours noires ; tibia et basitarse postérieur normaux non élargis ni modifiés",
+     "go": "b9",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M59.jpg",
+       "alt": "A. atriceps M (habitus)",
+       "legende": "Fig. 59 : A. atriceps ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M60.jpg",
+       "alt": "A. sichelii M (habitus)",
+       "legende": "Fig. 60 : A. sichelii ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M61.jpg",
+       "alt": "A. leucophaea M (habitus)",
+       "legende": "Fig. 61 : A. leucophaea ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M62.jpg",
+       "alt": "A. aestivalis M (face)",
+       "legende": "Fig. 62 : A. aestivalis ♂ (face)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 8 : quel caractère observez-vous ?"
+  },
+  "b9": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Face noire/avec des dessins clairs peu étendus ; scape noire/avec une petite tache jaune",
+     "go": "b10"
+    },
+    {
+     "t": "Face avec des dessins clairs bien visibles ; scape largement jaune devant",
+     "go": "b12"
+    }
+   ],
+   "q": "Point 9 : quel caractère observez-vous ?"
+  },
+  "b10": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Face avec une pilosité entièrement noire (Fig. 59) , au plus quelques poils gris à l’apex du clypeus et sur le labre ; thorax et T1-2 à pilosité grisâtre même chez les individus frais, les suivants noirs (Fig. 59) ; yeux noirs ; 12-14mm",
+     "go": "r_atriceps",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M59.jpg",
+       "alt": "A. atriceps M (habitus)",
+       "legende": "Fig. 59 : A. atriceps ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Face avec une pilosité partiellement claire (Fig. 60-61) ; T3-5 parfois avec des bandes terminales de poils plus clairs peu distinctes ; yeux noirs ou partiellement éclaircis",
+     "go": "b11",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M60.jpg",
+       "alt": "A. sichelii M (habitus)",
+       "legende": "Fig. 60 : A. sichelii ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M61.jpg",
+       "alt": "A. leucophaea M (habitus)",
+       "legende": "Fig. 61 : A. leucophaea ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 10 : quel caractère observez-vous ?"
+  },
+  "b11": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Corse uniquement ; pilosité rousse très vive sur le thorax et les premiers tergites (devant grisâtre chez les spécimens âgés), noire ensuite ; yeux noirs ; 12-14mm",
+     "go": "r_sichelii"
+    },
+    {
+     "t": "Pas en Corse ; pilosité grisâtre-brunâtre sur le thorax et les premiers tergites ; yeux légèrement éclaircis (Fig. 61) ; face partiellement jaune ; 11-13mm *",
+     "go": "r_leucophaea",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M61.jpg",
+       "alt": "A. leucophaea M (habitus)",
+       "legende": "Fig. 61 : A. leucophaea ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 11 : quel caractère observez-vous ?"
+  },
+  "b12": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Dernier article des tarses médians avec une touffe de poils noirs dense de chaque côté (Fig. 63) ; face plus largement jaune, la coloration jaune du clypeus séparée de celles des aires para- clypéales par une zone sombre (Fig. 62); yeux noirs ; 14-15mm",
+     "go": "r_aestivalis",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M63.jpg",
+       "alt": "A. aestivalis M (habitus)",
+       "legende": "Fig. 63 : A. aestivalis ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M62.jpg",
+       "alt": "A. aestivalis M (face)",
+       "legende": "Fig. 62 : A. aestivalis ♂ (face)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Dernier article des tarses médians sans touffe de poils, avec quelques poils isolés ; face mois largement jaune, une bande à l’apex remontant plus ou moins fortement au milieu vers la base ; yeux clairs, grisâtres, bleutés ou verdâtres (Fig. 64-65)",
+     "go": "b13",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M64.jpg",
+       "alt": "A. atroalba M (habitus)",
+       "legende": "Fig. 64 : A. atroalba ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M65.jpg",
+       "alt": "A. retusa M (habitus)",
+       "legende": "Fig. 65 : A. retusa ♂ (habitus)",
+       "credit": "Milan (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 12 : quel caractère observez-vous ?"
+  },
+  "b13": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Pilosité des tarses médians plus longue, sur le bord postérieur avec une pilosité noire à la base et blanche à l’extrémité (Fig. 64) ; masque facial de forme triangulaire, rarement sans ligne médiane remontant vers la base du clypeus",
+     "go": "r_atroalba",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M64.jpg",
+       "alt": "A. atroalba M (habitus)",
+       "legende": "Fig. 64 : A. atroalba ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Pilosité des tarses médians noire (Fig. 65) ; masque facial avec une large bande jaune à l’apex atteignant les aires para-clypéales sur le côté, souvent avec une ligne parfois incomplète remontant vers la base du clypeus",
+     "go": "r_retusa",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M65.jpg",
+       "alt": "A. retusa M (habitus)",
+       "legende": "Fig. 65 : A. retusa ♂ (habitus)",
+       "credit": "Milan (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 13 : quel caractère observez-vous ?"
+  },
+  "b14": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Mandibules partiellement jaunes/blanches (Fig. 66-78)",
+     "go": "b15",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M66.jpg",
+       "alt": "A. fulvipes M (habitus)",
+       "legende": "Fig. 66 : A. fulvipes ♂ (habitus)",
+       "credit": "Stéphane Ferraris, (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M67.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+       "credit": "Robert (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M68.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 68 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M69.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 69 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Mandibules entièrement noires (Fig. 79-87)",
+     "go": "b24",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M79.jpg",
+       "alt": "A. balneorum M",
+       "legende": "Fig. 79 : A. balneorum M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M80.jpg",
+       "alt": "A. nigrovittata M",
+       "legende": "Fig. 80 : A. nigrovittata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M81.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 81 : A. plagiata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M82.jpg",
+       "alt": "A. canescens M (habitus)",
+       "legende": "Fig. 82 : A. canescens ♂ (habitus)",
+       "credit": "Julia Moning, (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 14 : quel caractère observez-vous ?"
+  },
+  "b15": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Tegument des tibias et basitarses partiellement oranges (Fig. 66) ; dessin clair du clypeus en forme de T inversé ; yeux verts ; associée à Stachys recta",
+     "go": "r_fulvipes",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M66.jpg",
+       "alt": "A. fulvipes M (habitus)",
+       "legende": "Fig. 66 : A. fulvipes ♂ (habitus)",
+       "credit": "Stéphane Ferraris, (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Tegument des tibias sombres, au plus les derniers articles des tarses éclaircies (Fig. 67)",
+     "go": "b16",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M67.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+       "credit": "Robert (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 15 : quel caractère observez-vous ?"
+  },
+  "b16": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Aires paraclypéales sombes (Fig. 67) , au plus une petite zone claire le long du clypeus à sa base ; clypeus entièrement blanc, une petite tache sur les mandibules (parfois réduite) ; basitarse postérieur légèrement modifié (Fig. 67)",
+     "go": "r_plagiata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M67.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+       "credit": "Robert (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Aires paraclypéales en partie claires, atteignant les orbites internes (Fig. 68-78); clypeus à dessins blancs ou jaunes, tache sur les mandibules plus developpée",
+     "go": "b17",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M68.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 68 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M69.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 69 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M70.jpg",
+       "alt": "A. bimaculata M",
+       "legende": "Fig. 70 : A. bimaculata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M71.jpg",
+       "alt": "A. podagra M (habitus)",
+       "legende": "Fig. 71 : A. podagra ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 16 : quel caractère observez-vous ?"
+  },
+  "b17": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Masque facial entièrement claire, avec seulement 2 taches sombres à la base du labre, et parfois 2 points sombres à la jonction du clypeus et des aires paraclypéales vers sa base (Fig. 68-72)",
+     "go": "b18",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M68.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 68 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M69.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 69 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M70.jpg",
+       "alt": "A. bimaculata M",
+       "legende": "Fig. 70 : A. bimaculata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M71.jpg",
+       "alt": "A. podagra M (habitus)",
+       "legende": "Fig. 71 : A. podagra ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Masque facial plus réduit, avec des taches sombres plus étendues sur le clypeus (Fig. 73-78)",
+     "go": "b21",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M73.jpg",
+       "alt": "A. femorata M (habitus)",
+       "legende": "Fig. 73 : A. femorata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M74.jpg",
+       "alt": "A. crassipes M",
+       "legende": "Fig. 74 : A. crassipes M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M75.jpg",
+       "alt": "A. crassipes M (habitus)",
+       "legende": "Fig. 75 : A. crassipes ♂ (habitus)",
+       "credit": "Rafael Carbonell (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M76.jpg",
+       "alt": "A. agama M (habitus)",
+       "legende": "Fig. 76 : A. agama ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 17 : quel caractère observez-vous ?"
+  },
+  "b18": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Dernier article des tarses médians avec une touffe de poils denses de chaque côté (Fig. 68-69) ; pilosité du thorax, T1(2 à l’apex) à pilosité rousse (jaune-gris chez les spécimens âgés) le reste des tergites à pilosité noire, pattes à pilosité noire ; masque facial jaune ; une petite dent à l’apex du tibia postérieur ; yeux verts clairs ; 9-11mm",
+     "go": "r_fulvodimidiata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M68.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 68 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M69.jpg",
+       "alt": "A. fulvodimidiata",
+       "legende": "Fig. 69 : A. fulvodimidiata",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Dernier article des tarses médians sans pilosité spéciale ; abdomen avec des bandes apicales sur tous les tergites ou à pilosité entièrement claire ; pattes à pilosité claire",
+     "go": "b19"
+    }
+   ],
+   "q": "Point 18 : quel caractère observez-vous ?"
+  },
+  "b19": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Tergites à bandes pileuses apicales bien marquées ; masque facial jaune ; yeux verts ; 8-10mm",
+     "go": "r_bimaculata"
+    },
+    {
+     "t": "Tergites à pilosité claire sans bandes apicales bien marquées (Fig. 71-72) ; masque facial blanc ; yeux verts ou noirs",
+     "go": "b20",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M71.jpg",
+       "alt": "A. podagra M (habitus)",
+       "legende": "Fig. 71 : A. podagra ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M72.jpg",
+       "alt": "A. gallica M (habitus)",
+       "legende": "Fig. 72 : A. gallica ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 19 : quel caractère observez-vous ?"
+  },
+  "b20": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Basitarse postérieur modifié avec une dent au bord antérieur ; yeux verts ; base du T2 glabre",
+     "go": "r_podagra"
+    },
+    {
+     "t": "Basitarse postérieur sans dent ; yeux noirs ; tergites uniformément jaunâtres",
+     "go": "r_gallica"
+    }
+   ],
+   "q": "Point 20 : quel caractère observez-vous ?"
+  },
+  "b21": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Clypeus avec une bande jaune apicale (parfois interrompue au centre) ; fémurs et tibias postérieurs larges (Fig. 73) ; basitarse postérieur modifié avec une dent (Fig. 73) ; yeux verts/bleus ; tergites avec des bandes apicales de poils claris ; sur Echium",
+     "go": "r_femorata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M73.jpg",
+       "alt": "A. femorata M (habitus)",
+       "legende": "Fig. 73 : A. femorata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Clypeus avec une marque jaune en forme de T inversé ou « triangulaire », toujours avec une ligne plus ou moins large remontant vers la base du clypeus ; yeux verts, bleus",
+     "go": "b22"
+    }
+   ],
+   "q": "Point 21 : quel caractère observez-vous ?"
+  },
+  "b22": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Marque clypéal en forme de T inversé ; fémurs postérieurs très larges avec un dent en dessous ; éperon interne des tibias postérieurs modifiés en dent ; yeux vert- marrons ; des bandes apicales de pilosité feutrée blanche les tergites ; 10-12mm",
+     "go": "r_crassipes"
+    },
+    {
+     "t": "Fémurs postérieurs légèrement ou non élargis ; éperons des tibias postérieurs normaux",
+     "go": "b23"
+    }
+   ],
+   "q": "Point 22 : quel caractère observez-vous ?"
+  },
+  "b23": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "T1-2 à pilosité claire sur le disque ; bandes apicales blanches au plus sur T2-3 ; marque clypéale triangulaire (Fig. 76) ; 14-16mm",
+     "go": "r_agama",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M76.jpg",
+       "alt": "A. agama M (habitus)",
+       "legende": "Fig. 76 : A. agama ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "T1-2 à pilosité claire sur le disque ; bandes apicales blanches sur T2-3(4-5) ; basitarse avec une carène sur la tranche antérieur et une petite dent au bout Fig. 77) ; 15-17mm",
+     "go": "r_robusta",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M77.jpg",
+       "alt": "A. robusta M (habitus)",
+       "legende": "Fig. 77 : A. robusta ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Uniquement le T1 à pilosité claire sur le disque (Fig. 78) ; T2-5 à bandes apicales blanches dressés, hirsutes (Fig. 78) ; masque faciale (Fig. XX) ; <12mm",
+     "go": "r_quadrimaculata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M78.jpg",
+       "alt": "A. quadrimaculata M",
+       "legende": "Fig. 78 : A. quadrimaculata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 23 : quel caractère observez-vous ?"
+  },
+  "b24": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Aires paraclypéales sombres (Fig. 79-83) , au plus une petite zone claire le long du clypeus à sa base ou vers la base des mandibules ; yeux noirs",
+     "go": "b25",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M79.jpg",
+       "alt": "A. balneorum M",
+       "legende": "Fig. 79 : A. balneorum M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M80.jpg",
+       "alt": "A. nigrovittata M",
+       "legende": "Fig. 80 : A. nigrovittata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M81.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 81 : A. plagiata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M82.jpg",
+       "alt": "A. canescens M (habitus)",
+       "legende": "Fig. 82 : A. canescens ♂ (habitus)",
+       "credit": "Julia Moning, (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Aires paraclypéales partiellement claires (Fig. 85-87), parfois juste une ligne le long des orbites internes ; yeux verts-marrons",
+     "go": "b28",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M85.jpg",
+       "alt": "A. furcata M (habitus)",
+       "legende": "Fig. 85 : A. furcata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M86.jpg",
+       "alt": "A. affinis M (habitus)",
+       "legende": "Fig. 86 : A. affinis ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M87.jpg",
+       "alt": "A. mucida M (habitus)",
+       "legende": "Fig. 87 : A. mucida ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 24 : quel caractère observez-vous ?"
+  },
+  "b25": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Clypeus partiellement noire à sa base sur les côtés (Fig. 79-80), masque facial réduit ; pilosité roussâtre sur thorax et T1 ; basitarse postérieur normal ; sur Echium",
+     "go": "b26",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M79.jpg",
+       "alt": "A. balneorum M",
+       "legende": "Fig. 79 : A. balneorum M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M80.jpg",
+       "alt": "A. nigrovittata M",
+       "legende": "Fig. 80 : A. nigrovittata M",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Clypeus entièrement jaune/blanc (Fig. 81-83), souvent avec une petite tache claire sur les aires paraclypéales le long du clypeus à sa base de chaque côté",
+     "go": "b27",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M81.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 81 : A. plagiata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M82.jpg",
+       "alt": "A. canescens M (habitus)",
+       "legende": "Fig. 82 : A. canescens ♂ (habitus)",
+       "credit": "Julia Moning, (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M83.jpg",
+       "alt": "A. punctilabris M (face)",
+       "legende": "Fig. 83 : A. punctilabris ♂ (face)",
+       "credit": "Pierre Rasmont, Pollinator (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 25 : quel caractère observez-vous ?"
+  },
+  "b26": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "En Corse ; pilosité presque entièrement rousse sur l’abdomen",
+     "go": "r_nigrovittata"
+    },
+    {
+     "t": "Pas en Corse ; pilosité principalement blanche sur l’abdomen",
+     "go": "r_balneorum"
+    }
+   ],
+   "q": "Point 26 : quel caractère observez-vous ?"
+  },
+  "b27": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Pilosité générale souvent rousse-brune : masque facial blanc, labre largement blanc sauf 2 points à la base ; basitarse postérieur légèrement modifié (Fig. 67 & 81); dernier article des tarses médians sans pilosité particulière ; mai-aout",
+     "go": "r_plagiata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M67.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+       "credit": "Robert (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M81.jpg",
+       "alt": "A. plagiata M (habitus)",
+       "legende": "Fig. 81 : A. plagiata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Pilosité générale grise/blanche et noire (Fig. 82) ; masque facial jaune (Fig. 83) ; mandibules toujours noires ; labre souvent avec seulement une ligne centrale jaune (Fig. 83) ; basitarse postérieur non modifié ; dernier article du tarse médian parfois avec une touffe de poils dense ; février-avril",
+     "go": "r_subterranea_punctilabris",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M82.jpg",
+       "alt": "A. canescens M (habitus)",
+       "legende": "Fig. 82 : A. canescens ♂ (habitus)",
+       "credit": "Julia Moning, (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_M83.jpg",
+       "alt": "A. punctilabris M (face)",
+       "legende": "Fig. 83 : A. punctilabris ♂ (face)",
+       "credit": "Pierre Rasmont, Pollinator (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 27 : quel caractère observez-vous ?"
+  },
+  "b28": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Bandes pileuses blanches apicales sur les T2-5 bien nettes (Fig. 84) ; fémurs postérieurs larges avec un dent en dessous à la base ; éperon interne des tibias postérieurs modifiés en dent ; yeux vert-marrons ; 10-12mm",
+     "go": "r_calcarata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M84.jpg",
+       "alt": "A. calcarata M (habitus)",
+       "legende": "Fig. 84 : A. calcarata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Bandes pileuses blanches apicales sur T2-T3 ou sans bandes apicales ; fémurs et tibias postérieurs normaux ; yeux variables",
+     "go": "b29"
+    }
+   ],
+   "q": "Point 28 : quel caractère observez-vous ?"
+  },
+  "b29": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Face entièrement jaune ; scape que partiellement jaune devant, avec des marques réduites voir absentes (Fig. 85) ; pilosité brune relativement uniforme",
+     "go": "r_furcata",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M85.jpg",
+       "alt": "A. furcata M (habitus)",
+       "legende": "Fig. 85 : A. furcata ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Face plus largement noire ; scape plus largement jaune devant ; T2-3 avec des bandes apicales de pilosité blanche",
+     "go": "b30"
+    }
+   ],
+   "q": "Point 29 : quel caractère observez-vous ?"
+  },
+  "b30": {
+   "layout": "large",
+   "choices": [
+    {
+     "t": "Aires paraclypéales avec seulement une petite bande jaune le long des orbites internes (Fig. 87), clypeus plus sombre ; 15-16mm *",
+     "go": "r_mucida",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M87.jpg",
+       "alt": "A. mucida M (habitus)",
+       "legende": "Fig. 87 : A. mucida ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    },
+    {
+     "t": "Aires paraclypéales plus largement jaunes (Fig. 86), clypeus plus largement clair ; 16- 18mm *",
+     "go": "r_affinis",
+     "imgs": [
+      {
+       "src": "images/anthophores/fig_M86.jpg",
+       "alt": "A. affinis M (habitus)",
+       "legende": "Fig. 86 : A. affinis ♂ (habitus)",
+       "credit": " (CC BY-NC-SA, recadré)"
+      }
+     ],
+     "imgLayout": "grille"
+    }
+   ],
+   "q": "Point 30 : quel caractère observez-vous ?"
   }
  },
  "results": {
-  "r_terr": {
-   "fiche": "terr"
+  "r_plumipes": {
+   "fiche": "anthophora_plumipes"
   },
-  "r_luc": {
-   "fiche": "luc"
+  "r_dispar": {
+   "fiche": "anthophora_dispar"
   },
-  "r_lapid": {
-   "fiche": "lapid"
+  "r_fulvitarsis": {
+   "fiche": "anthophora_fulvitarsis"
   },
-  "r_pasc": {
-   "fiche": "pasc"
+  "r_pubescens": {
+   "fiche": "anthophora_pubescens"
+  },
+  "r_crinipes": {
+   "fiche": "anthophora_crinipes"
+  },
+  "r_senescens": {
+   "fiche": "anthophora_senescens"
+  },
+  "r_dufourii": {
+   "fiche": "anthophora_dufourii"
+  },
+  "r_atriceps": {
+   "fiche": "anthophora_atriceps"
+  },
+  "r_sichelii": {
+   "fiche": "anthophora_sichelii"
+  },
+  "r_leucophaea": {
+   "fiche": "anthophora_leucophaea"
+  },
+  "r_aestivalis": {
+   "fiche": "anthophora_aestivalis"
+  },
+  "r_atroalba": {
+   "fiche": "anthophora_atroalba"
+  },
+  "r_retusa": {
+   "fiche": "anthophora_retusa"
+  },
+  "r_fulvipes": {
+   "fiche": "anthophora_fulvipes"
+  },
+  "r_plagiata": {
+   "fiche": "anthophora_plagiata"
+  },
+  "r_fulvodimidiata": {
+   "fiche": "anthophora_fulvodimidiata"
+  },
+  "r_bimaculata": {
+   "fiche": "anthophora_bimaculata"
+  },
+  "r_podagra": {
+   "fiche": "anthophora_podagra"
+  },
+  "r_gallica": {
+   "fiche": "anthophora_gallica"
+  },
+  "r_femorata": {
+   "fiche": "anthophora_femorata"
+  },
+  "r_crassipes": {
+   "fiche": "anthophora_crassipes"
+  },
+  "r_agama": {
+   "fiche": "anthophora_agama"
+  },
+  "r_robusta": {
+   "fiche": "anthophora_robusta"
+  },
+  "r_quadrimaculata": {
+   "fiche": "anthophora_quadrimaculata"
+  },
+  "r_nigrovittata": {
+   "fiche": "anthophora_nigrovittata"
+  },
+  "r_balneorum": {
+   "fiche": "anthophora_balneorum"
+  },
+  "r_subterranea_punctilabris": {
+   "nom": "A. subterranea / A. punctilabris",
+   "latin": "Anthophora sp.",
+   "desc": "La clé ne sépare pas ces espèces à ce stade : comparer les fiches.",
+   "similaires": [
+    "anthophora_subterranea",
+    "anthophora_punctilabris"
+   ]
+  },
+  "r_calcarata": {
+   "fiche": "anthophora_calcarata"
+  },
+  "r_furcata": {
+   "fiche": "anthophora_furcata"
+  },
+  "r_mucida": {
+   "fiche": "anthophora_mucida"
+  },
+  "r_affinis": {
+   "fiche": "anthophora_affinis"
   }
  }
 }
