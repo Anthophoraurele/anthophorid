@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_femorata",
+ "nom": "Anthophora femorata",
+ "latin": "Anthophora (Paramegilla) femorata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-juillet",
+ "habitat": "méditerranée, sur Echium",
+ "desc": "Taille : ~15-17mm. Fréquence : peu commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_femorata.jpg",
+   "alt": "femorata ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_femorata.jpg",
+   "alt": "femorata ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F47.jpg",
+   "alt": "A. femorata F (habitus)",
+   "legende": "Fig. 47 : A. femorata ♀ (habitus)",
+   "credit": "Aurèle Baretje (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F48.jpg",
+   "alt": "A. femorata F (habitus)",
+   "legende": "Fig. 48 : A. femorata ♀ (habitus)",
+   "credit": "Aurèle Baretje (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M73.jpg",
+   "alt": "A. femorata M (habitus)",
+   "legende": "Fig. 73 : A. femorata ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

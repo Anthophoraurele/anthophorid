@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_balneorum",
+ "nom": "Anthophora balneorum",
+ "latin": "Anthophora (Paramegilla) balneorum",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-aout",
+ "habitat": "Alpes et Pyrénées, sur Echium",
+ "desc": "Taille : ~12-14mm. Fréquence : peu commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_balneorum.jpg",
+   "alt": "balneorum ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_balneorum.jpg",
+   "alt": "balneorum ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F07.jpg",
+   "alt": "A. balneorum F (habitus)",
+   "legende": "Fig. 7 : A. balneorum ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F18.jpg",
+   "alt": "A. balneorum F (habitus)",
+   "legende": "Fig. 18 : A. balneorum ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M79.jpg",
+   "alt": "A. balneorum M",
+   "legende": "Fig. 79 : A. balneorum M",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_robusta",
+ "nom": "Anthophora robusta",
+ "latin": "Anthophora (Lophanthophora) robusta",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-juillet",
+ "habitat": "méditerranéen/subméditerranéen",
+ "desc": "Taille : ~16-19mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_robusta.jpg",
+   "alt": "robusta ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_robusta.jpg",
+   "alt": "robusta ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F20.jpg",
+   "alt": "A. robusta F (habitus)",
+   "legende": "Fig. 20 : A. robusta ♀ (habitus)",
+   "credit": "Paolo Rosa, (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F21.jpg",
+   "alt": "A. robusta F (habitus)",
+   "legende": "Fig. 21 : A. robusta ♀ (habitus)",
+   "credit": "Paolo (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M77.jpg",
+   "alt": "A. robusta M (habitus)",
+   "legende": "Fig. 77 : A. robusta ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

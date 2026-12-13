@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_nigrovittata",
+ "nom": "Anthophora nigrovittata",
+ "latin": "Anthophora (Paramegilla) nigrovittata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-mai principalement",
+ "habitat": "Corse uniquement",
+ "desc": "Taille : ~12-14mm. Fréquence : commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_nigrovittata.jpg",
+   "alt": "nigrovittata ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_nigrovittata.jpg",
+   "alt": "nigrovittata ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F15.jpg",
+   "alt": "A. nigrovittata F (habitus)",
+   "legende": "Fig. 15 : A. nigrovittata ♀ (habitus)",
+   "credit": "Pierre Rasmont, Pollinator (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M80.jpg",
+   "alt": "A. nigrovittata M",
+   "legende": "Fig. 80 : A. nigrovittata M",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

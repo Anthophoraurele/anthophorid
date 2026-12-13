@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_plagiata",
+ "nom": "Anthophora plagiata",
+ "latin": "Anthophora plagiata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-août (mâle, selon la clé)",
+ "habitat": "",
+ "desc": "Taille : non précisée. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/fig_F02.jpg",
+   "alt": "A. plagiata F (habitus)",
+   "legende": "Fig. 2 : A. plagiata ♀ (habitus)",
+   "credit": "Nicolas Vereecken, Pollinator (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F16.jpg",
+   "alt": "A. plagiata F (habitus)",
+   "legende": "Fig. 16 : A. plagiata ♀ (habitus)",
+   "credit": "Henrik Gyurkovics, Pollinator (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M67.jpg",
+   "alt": "A. plagiata M (habitus)",
+   "legende": "Fig. 67 : A. plagiata ♂ (habitus)",
+   "credit": "Robert (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M81.jpg",
+   "alt": "A. plagiata M (habitus)",
+   "legende": "Fig. 81 : A. plagiata ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

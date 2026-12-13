@@ -1,0 +1,25 @@
+{
+ "id": "anthophora_punctilabris",
+ "nom": "Anthophora punctilabris",
+ "latin": "Anthophora (Anthophora) punctilabris",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "février-avril",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~14-15mm ?. Fréquence : très rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_M_punctilabris.jpg",
+   "alt": "punctilabris ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_M83.jpg",
+   "alt": "A. punctilabris M (face)",
+   "legende": "Fig. 83 : A. punctilabris ♂ (face)",
+   "credit": "Pierre Rasmont, Pollinator (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

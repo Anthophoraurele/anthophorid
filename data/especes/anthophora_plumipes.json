@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_plumipes",
+ "nom": "Anthophora plumipes",
+ "latin": "Anthophora (Anthophora) plumipes",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-juin principalement",
+ "habitat": "partout",
+ "desc": "Taille : ~13-15mm. Fréquence : commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_plumipes.jpg",
+   "alt": "plumipes ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_plumipes.jpg",
+   "alt": "plumipes ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F04.jpg",
+   "alt": "A. plumipes F (habitus)",
+   "legende": "Fig. 4 : A. plumipes ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F03.jpg",
+   "alt": "A. plumipes F (habitus)",
+   "legende": "Fig. 3 : A. plumipes ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M52.jpg",
+   "alt": "A. plumipes M (habitus)",
+   "legende": "Fig. 52 : A. plumipes ♂ (habitus)",
+   "credit": "Aurèle (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "anthophora_atriceps",
+ "nom": "Anthophora atriceps",
+ "latin": "Anthophora (Pyganthophora) atriceps",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-mai principalement",
+ "habitat": "méditerranée, souvent associé à Lavandula stoechas.",
+ "desc": "Taille : ~11-13mm. Fréquence : peu commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_atriceps.jpg",
+   "alt": "atriceps ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_atriceps.jpg",
+   "alt": "atriceps ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_M59.jpg",
+   "alt": "A. atriceps M (habitus)",
+   "legende": "Fig. 59 : A. atriceps ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

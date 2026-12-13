@@ -1,0 +1,49 @@
+{
+ "id": "anthophora_crassipes",
+ "nom": "Anthophora crassipes",
+ "latin": "Anthophora (Petalosternon) crassipes",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "Mai-octobre (2 générations dans le sud probablement, une seule en juillet-aout dans le Nord)",
+ "habitat": "méditerrané-atlantique",
+ "desc": "Taille : ~10-12mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_crassipes.jpg",
+   "alt": "crassipes ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_crassipes.jpg",
+   "alt": "crassipes ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F41.jpg",
+   "alt": "A. crassipes F (habitus)",
+   "legende": "Fig. 41 : A. crassipes ♀ (habitus)",
+   "credit": "Roddy (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F42.jpg",
+   "alt": "A. crassipes F (face)",
+   "legende": "Fig. 42 : A. crassipes ♀ (face)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M74.jpg",
+   "alt": "A. crassipes M",
+   "legende": "Fig. 74 : A. crassipes M",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M75.jpg",
+   "alt": "A. crassipes M (habitus)",
+   "legende": "Fig. 75 : A. crassipes ♂ (habitus)",
+   "credit": "Rafael Carbonell (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_calcarata",
+ "nom": "Anthophora calcarata",
+ "latin": "Anthophora (Petalosternon) calcarata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "phénologie pas très claire, potentiellement en automne/hiver sur Romarin mais aussi en été",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~10-12mm. Fréquence : très rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_calcarata.jpg",
+   "alt": "calcarata ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_calcarata.jpg",
+   "alt": "calcarata ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F34.jpg",
+   "alt": "A. calcarata F (habitus)",
+   "legende": "Fig. 34 : A. calcarata ♀ (habitus)",
+   "credit": "Pierre (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M84.jpg",
+   "alt": "A. calcarata M (habitus)",
+   "legende": "Fig. 84 : A. calcarata ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

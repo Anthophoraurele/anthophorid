@@ -1,0 +1,31 @@
+{
+ "id": "anthophora_leucophaea",
+ "nom": "Anthophora leucophaea",
+ "latin": "Anthophora (Pyganthophora) leucophaea",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-avril principalement",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~12-14mm. Fréquence : très rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_leucophaea.jpg",
+   "alt": "leucophaea ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_leucophaea.jpg",
+   "alt": "leucophaea ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_M61.jpg",
+   "alt": "A. leucophaea M (habitus)",
+   "legende": "Fig. 61 : A. leucophaea ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_senescens",
+ "nom": "Anthophora senescens",
+ "latin": "Anthophora (Anthophora) senescens",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-avril ?",
+ "habitat": "méditerranéen/subméditerranéen ?",
+ "desc": "Taille : ~12-14mm. Fréquence : très rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_senescens.jpg",
+   "alt": "senescens ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_senescens.jpg",
+   "alt": "senescens ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F39.jpg",
+   "alt": "A. senescens F (habitus)",
+   "legende": "Fig. 39 : A. senescens ♀ (habitus)",
+   "credit": "Pierre (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M57.jpg",
+   "alt": "A. senescens M (habitus)",
+   "legende": "Fig. 57 : A. senescens ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

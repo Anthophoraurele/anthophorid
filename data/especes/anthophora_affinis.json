@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_affinis",
+ "nom": "Anthophora affinis",
+ "latin": "Anthophora (Lophanthophora) affinis",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "avril-juin principalement",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~16-20mm. Fréquence : peu commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_affinis.jpg",
+   "alt": "affinis ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_affinis.jpg",
+   "alt": "affinis ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F27.jpg",
+   "alt": "A. affinis F (habitus)",
+   "legende": "Fig. 27 : A. affinis ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M86.jpg",
+   "alt": "A. affinis M (habitus)",
+   "legende": "Fig. 86 : A. affinis ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

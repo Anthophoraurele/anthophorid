@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_subterranea",
+ "nom": "Anthophora subterranea",
+ "latin": "Anthophora (Anthophora) subterranea",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "février-mai",
+ "habitat": "Corse, (continent ?)",
+ "desc": "Taille : ~15-18mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_subterranea.jpg",
+   "alt": "subterranea ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_subterranea.jpg",
+   "alt": "subterranea ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F17.jpg",
+   "alt": "A. subterranea F (habitus)",
+   "legende": "Fig. 17 : A. subterranea ♀ (habitus)",
+   "credit": "Nicolas Vereecken, (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F19.jpg",
+   "alt": "A. subterranea F (habitus)",
+   "legende": "Fig. 19 : A. subterranea ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M82.jpg",
+   "alt": "A. canescens M (habitus)",
+   "legende": "Fig. 82 : A. canescens ♂ (habitus)",
+   "credit": "Julia Moning, (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

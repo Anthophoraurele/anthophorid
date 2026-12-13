@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_gallica",
+ "nom": "Anthophora gallica",
+ "latin": "Anthophora (Paramegilla) gallica",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "juin-juillet principalement",
+ "habitat": "méditerranéen/subméditerranéen",
+ "desc": "Taille : ~13-15mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_gallica.jpg",
+   "alt": "gallica ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_gallica.jpg",
+   "alt": "gallica ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F11.jpg",
+   "alt": "A. gallica F (habitus)",
+   "legende": "Fig. 11 : A. gallica ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F12.jpg",
+   "alt": "A. gallica F (habitus)",
+   "legende": "Fig. 12 : A. gallica ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M72.jpg",
+   "alt": "A. gallica M (habitus)",
+   "legende": "Fig. 72 : A. gallica ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

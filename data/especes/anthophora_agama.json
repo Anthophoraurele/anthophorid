@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_agama",
+ "nom": "Anthophora agama",
+ "latin": "Anthophora (Lophanthophora) agama",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-juin principalement",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~15-18mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_agama.jpg",
+   "alt": "agama ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_agama.jpg",
+   "alt": "agama ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F31.jpg",
+   "alt": "A. agama F (habitus)",
+   "legende": "Fig. 31 : A. agama ♀ (habitus)",
+   "credit": "Aurèle (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M76.jpg",
+   "alt": "A. agama M (habitus)",
+   "legende": "Fig. 76 : A. agama ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

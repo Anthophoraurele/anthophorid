@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_crinipes",
+ "nom": "Anthophora crinipes",
+ "latin": "Anthophora (Anthophora) crinipes",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-juin",
+ "habitat": "2/3-3/4 sud du pays",
+ "desc": "Taille : ~11-13mm. Fréquence : commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_crinipes.jpg",
+   "alt": "crinipes ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_crinipes.jpg",
+   "alt": "crinipes ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F37.jpg",
+   "alt": "A. crinipes F (habitus)",
+   "legende": "Fig. 37 : A. crinipes ♀ (habitus)",
+   "credit": "Nico (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F38.jpg",
+   "alt": "A. crinipes F (scopa)",
+   "legende": "Fig. 38 : A. crinipes ♀ (scopa)",
+   "credit": "Paolo (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M56.jpg",
+   "alt": "A. crinipes M (habitus)",
+   "legende": "Fig. 56 : A. crinipes ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

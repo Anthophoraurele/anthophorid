@@ -1,0 +1,25 @@
+{
+ "id": "anthophora_fulvodimidiata",
+ "nom": "Anthophora fulvodimidiata",
+ "latin": "Anthophora (Heliophila) fulvodimidiata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "juillet-août surtout",
+ "habitat": "méditerranée, sur Carlina principalement",
+ "desc": "Taille : ~9-11mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_fulvodimidiata.jpg",
+   "alt": "fulvodimidiata ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_fulvodimidiata.jpg",
+   "alt": "fulvodimidiata ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  }
+ ]
+}

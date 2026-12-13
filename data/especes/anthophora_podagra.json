@@ -1,0 +1,43 @@
+{
+ "id": "anthophora_podagra",
+ "nom": "Anthophora podagra",
+ "latin": "Anthophora (Paramegilla) podagra",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "juin-aout ?",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~12-14mm. Fréquence : très rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_podagra.jpg",
+   "alt": "podagra ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_podagra.jpg",
+   "alt": "podagra ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F09.jpg",
+   "alt": "A. podagra F (habitus)",
+   "legende": "Fig. 9 : A. podagra ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_F10.jpg",
+   "alt": "A. podagra F (habitus)",
+   "legende": "Fig. 10 : A. podagra ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M71.jpg",
+   "alt": "A. podagra M (habitus)",
+   "legende": "Fig. 71 : A. podagra ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

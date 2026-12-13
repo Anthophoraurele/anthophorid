@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_mucida",
+ "nom": "Anthophora mucida",
+ "latin": "Anthophora (Lophanthophora) mucida",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "avril-juillet",
+ "habitat": "méditerranée/subméditerranéen",
+ "desc": "Taille : ~15-17mm. Fréquence : peu commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_mucida.jpg",
+   "alt": "mucida ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_mucida.jpg",
+   "alt": "mucida ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F28.jpg",
+   "alt": "A. mucida F (habitus)",
+   "legende": "Fig. 28 : A. mucida ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M87.jpg",
+   "alt": "A. mucida M (habitus)",
+   "legende": "Fig. 87 : A. mucida ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

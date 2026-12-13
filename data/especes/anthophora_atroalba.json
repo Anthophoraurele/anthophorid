@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_atroalba",
+ "nom": "Anthophora atroalba",
+ "latin": "Anthophora (Pyganthophora) atroalba",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mars-mai principalement",
+ "habitat": "méditerranée",
+ "desc": "Taille : ~13-15mm. Fréquence : rare.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_atroalba.jpg",
+   "alt": "atroalba ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_atroalba.jpg",
+   "alt": "atroalba ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F24.jpg",
+   "alt": "A. atroalba F (habitus)",
+   "legende": "Fig. 24 : A. atroalba ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M64.jpg",
+   "alt": "A. atroalba M (habitus)",
+   "legende": "Fig. 64 : A. atroalba ♂ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}

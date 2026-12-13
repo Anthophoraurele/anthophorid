@@ -1,0 +1,37 @@
+{
+ "id": "anthophora_quadrimaculata",
+ "nom": "Anthophora quadrimaculata",
+ "latin": "Anthophora (Dasymegilla) quadrimaculata",
+ "famille": "Apidae",
+ "type": "Solitaire",
+ "periode": "mai-aout",
+ "habitat": "Partout, dans le sud plutôt en montagne",
+ "desc": "Taille : ~10-12mm. Fréquence : commune.",
+ "imgLayout": "grille",
+ "imgs": [
+  {
+   "src": "images/anthophores/dessin_F_quadrimaculata.jpg",
+   "alt": "quadrimaculata ♀",
+   "legende": "♀ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/dessin_M_quadrimaculata.jpg",
+   "alt": "quadrimaculata ♂",
+   "legende": "♂ : patron de coloration (variable)",
+   "credit": "Aurèle Baretje"
+  },
+  {
+   "src": "images/anthophores/fig_F40.jpg",
+   "alt": "A. quadrimaculata F (habitus)",
+   "legende": "Fig. 40 : A. quadrimaculata ♀ (habitus)",
+   "credit": " (CC BY-NC-SA, recadré)"
+  },
+  {
+   "src": "images/anthophores/fig_M78.jpg",
+   "alt": "A. quadrimaculata M",
+   "legende": "Fig. 78 : A. quadrimaculata M",
+   "credit": " (CC BY-NC-SA, recadré)"
+  }
+ ]
+}
