@@ -72,7 +72,18 @@ function sheet(s){
     ${sim.length ? `<p class="links"><b>Espèces proches :</b> ` + sim.map(o => `<a href="#/espece/${esc(o)}">${esc(SP[o].nom)}</a>`).join("") + `</p>` : ""}`;
 }
 
+const caption = m => [m.legende || m.alt, m.credit && "© " + m.credit].filter(Boolean).join(" · ");
+
+/* une grande image à la fois ; clic = plein écran avec légende et crédit */
+function slider(imgs){
+  if(!imgs?.length) return `<div class="slider vide">Pas d’illustration</div>`;
+  return `<div class="slider">` + imgs.map((m,j) =>
+    `<figure class="zoom" data-cap="${esc(caption(m))}"${j ? " hidden" : ""}><img loading="lazy" src="${esc(m.src)}" alt="${esc(m.alt || "")}"></figure>`).join("") +
+    (imgs.length > 1 ? `<button class="nav prev" data-d="-1" aria-label="Image précédente">‹</button><button class="nav next" data-d="1" aria-label="Image suivante">›</button><span class="count">1/${imgs.length}</span>` : "") + `</div>`;
+}
+
 function route(){
+  document.querySelector("main").classList.remove("wide");
   const [, a, b] = location.hash.split("/");
   $("back").onclick = () => history.back();
   if(a === "especes") return catalogue();
@@ -137,21 +148,29 @@ function show(key, idxs){
     v.innerHTML = `<div class="card res"><span class="tag">Résultat</span>${sheet(r)}
       ${key.results[cur].fiche ? `<p class="links"><a href="#/espece/${esc(r.id)}">Ouvrir la fiche autonome →</a></p>` : ""}</div>`;
   } else if(key.nodes[cur]){
-    const n = key.nodes[cur], lay = n.layout || "liste";
-    v.innerHTML = `<div class="card"><p class="q">${esc(n.q)}</p>
-      ${n.imgs ? `<div style="margin-bottom:12px">${gallery(n.imgs, n.imgLayout || "bande", true)}</div>` : ""}
-      <div class="choices ${lay}">` + n.choices.map((c,i) =>
-        `<button class="choice" data-i="${i}">${gallery(c.imgs, c.imgLayout || (lay === "liste" ? "unique" : "mosaique"), false)}<span>${esc(c.t)}</span></button>`
-      ).join("") + `</div></div>`;
-    v.querySelectorAll(".choice").forEach(b => b.onclick = () => {
+    const n = key.nodes[cur], some = n.choices.some(c => c.imgs?.length);
+    document.querySelector("main").classList.add("wide");
+    v.innerHTML = `<p class="q">${esc(n.q)}</p>
+      ${n.imgs ? gallery(n.imgs, n.imgLayout || "bande", true) : ""}
+      <div class="choices">` + n.choices.map((c,i) =>
+        `<div class="choice">${some ? slider(c.imgs) : ""}<button data-i="${i}">${esc(c.t)}</button></div>`
+      ).join("") + `</div>`;
+    v.querySelectorAll(".choice > button").forEach(b => b.onclick = () => {
       location.hash = `${base}/${pathStr([...steps, {i: +b.dataset.i}])}`; scrollTo(0,0);
+    });
+    v.querySelectorAll(".nav").forEach(b => b.onclick = () => {
+      const box = b.parentElement, f = [...box.querySelectorAll("figure")];
+      const i = f.findIndex(x => !x.hidden), j = (i + +b.dataset.d + f.length) % f.length;
+      f[i].hidden = true; f[j].hidden = false;
+      box.querySelector(".count").textContent = `${j+1}/${f.length}`;
     });
   } else v.innerHTML = `<div class="card">Nœud introuvable : « ${esc(cur)} ».</div>`;
 }
 
 document.addEventListener("click", e => {
   const f = e.target.closest("figure.zoom"); if(!f) return;
-  $("lb").innerHTML = `<img src="${f.querySelector("img").src}" alt="">`; $("lb").style.display = "flex";
+  $("lb").innerHTML = `<img src="${esc(f.querySelector("img").getAttribute("src"))}" alt=""><p>${esc(f.dataset.cap || f.querySelector("figcaption")?.textContent)}</p>`;
+  $("lb").style.display = "flex";
 });
 $("lb").onclick = () => $("lb").style.display = "none";
 window.addEventListener("hashchange", route);
