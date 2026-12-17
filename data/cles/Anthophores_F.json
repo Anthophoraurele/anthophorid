@@ -50,12 +50,30 @@
        "alt": "A. robusta F (habitus)",
        "legende": "Fig. 20 : A. robusta ♀ (habitus)",
        "credit": "Paolo Rosa, Pollinator Academy (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_F24.jpg",
+       "alt": "A. atroalba F (habitus)",
+       "legende": "Fig. 24 : A. atroalba ♀ (habitus)",
+       "credit": "Nicolas Vereecken, Pollinator Academy (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_F28.jpg",
+       "alt": "A. mucida F (habitus)",
+       "legende": "Fig. 28 : A. mucida ♀ (habitus)",
+       "credit": "Carlos Murias, iNaturalist (CC BY-NC-SA, recadré)"
+      },
+      {
+       "src": "images/anthophores/fig_F37.jpg",
+       "alt": "A. crinipes F (habitus)",
+       "legende": "Fig. 37 : A. crinipes ♀ (habitus)",
+       "credit": "Nico Blüthgen, iNaturalist (CC BY-NC-SA, recadré)"
       }
      ],
      "imgLayout": "grille"
     }
    ],
-   "q": "Point 1 : quel caractère observez-vous ?"
+   "q": "Point 1 : Bandes de poils à l'apex des tergites ?"
   },
   "b2": {
    "layout": "large",
@@ -102,10 +120,10 @@
        "credit": "Thomas Wood, Pollinator Academy (CC BY-NC-SA, recadré)"
       },
       {
-       "src": "images/anthophores/fig_F10.jpg",
-       "alt": "A. podagra F (habitus)",
-       "legende": "Fig. 10 : A. podagra ♀ (habitus)",
-       "credit": "Paolo Rosa, Pollinator Academy (CC BY-NC-SA, recadré)"
+       "src": "images/anthophores/fig_F13.jpg",
+       "alt": "A. plumipes F (habitus)",
+       "legende": "Fig. 13 : A. plumipes ♀ (habitus)",
+       "credit": "Flavio Valcanover, iNaturalist (CC BY-NC-SA, recadré)"
       },
       {
        "src": "images/anthophores/fig_F11.jpg",
@@ -114,16 +132,16 @@
        "credit": "Benoit Nabholz, iNaturalist (CC BY-NC-SA, recadré)"
       },
       {
-       "src": "images/anthophores/fig_F12.jpg",
-       "alt": "A. gallica F (habitus)",
-       "legende": "Fig. 12 : A. gallica ♀ (habitus)",
-       "credit": "Paolo Rosa, Pollinator Academy (CC BY-NC-SA, recadré)"
+       "src": "images/anthophores/fig_F16.jpg",
+       "alt": "A. plagiata F (habitus)",
+       "legende": "Fig. 16 : A. plagiata ♀ (habitus)",
+       "credit": "Henrik Gyurkovics, Pollinator Academy (CC BY-NC-SA, recadré)"
       }
      ],
      "imgLayout": "grille"
     }
    ],
-   "q": "Point 2 : quel caractère observez-vous ?"
+   "q": "Point 2 : couleur de la pilosité de la tête et du thorax ?"
   },
   "b3": {
    "layout": "large",
@@ -173,7 +191,7 @@
      "imgLayout": "grille"
     }
    ],
-   "q": "Point 3 : quel caractère observez-vous ?"
+   "q": "Point 3 : Couleur de la pilosité de l'abdomen ?"
   },
   "b4": {
    "layout": "large",
@@ -223,7 +241,7 @@
      "imgLayout": "grille"
     }
    ],
-   "q": "Point 4 : quel caractère observez-vous ?"
+   "q": "Point 4 : Pilosité, couleur des éperons tibiaux, couleur des yeux, aspect de la marge des tergites ?"
   },
   "b5": {
    "layout": "large",
